@@ -1,0 +1,4 @@
+Column,Data Type,Non-Null Count
+Quote,str,100
+Author,str,100
+Tags,str,97
